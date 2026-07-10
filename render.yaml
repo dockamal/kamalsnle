@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: snle-by-kamal
+    runtime: node
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: TEACHER_USERNAME
+        sync: false
+      - key: TEACHER_PASSWORD
+        sync: false

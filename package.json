@@ -1,0 +1,12 @@
+{
+  "name": "snle-by-kamal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SNLE by Kamal - nursing exam learning portal",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
